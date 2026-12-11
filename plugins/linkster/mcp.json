@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "linkster": {
+      "type": "streamable-http",
+      "url": "https://serv.linkster.co/mcp/rpc",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://serv.linkster.co/oauth/authorize",
+            "tokenUrl": "https://serv.linkster.co/oauth/token",
+            "resource": "https://serv.linkster.co/mcp/rpc",
+            "client": {
+              "mode": "cimd"
+            }
+          }
+        }
+      }
+    }
+  }
+}

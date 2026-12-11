@@ -1,0 +1,20 @@
+{
+  "name": "linkster",
+  "interface": {
+    "displayName": "Linkster"
+  },
+  "plugins": [
+    {
+      "name": "linkster",
+      "source": {
+        "source": "local",
+        "path": "./plugins/linkster"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

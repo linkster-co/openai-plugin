@@ -1,0 +1,55 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "linkster",
+  "version": "0.3.0",
+  "description": "Work in Linkster just by asking: check clicks, sales and ROI for every campaign and creator, discover new creators, and create or update campaigns, cooperations, creators and notes in a sentence.",
+  "author": {
+    "name": "Linkster GmbH",
+    "email": "support@linkster.co",
+    "url": "https://linkster.co"
+  },
+  "homepage": "https://linkster.co",
+  "license": "Apache-2.0",
+  "keywords": [
+    "influencer marketing",
+    "affiliate marketing",
+    "campaigns",
+    "creators",
+    "performance",
+    "influencer discovery",
+    "creator discovery"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Linkster",
+        "shortDescription": "Influencer marketing platform",
+        "longDescription": "Linkster is the performance-first influencer marketing platform. With this plugin, you just ask instead of clicking through reports: see how your campaigns and creators perform, from clicks to sales and ROI, find new creators who fit your brand, and keep cooperations, notes and contacts up to date in a sentence. It asks you before it changes anything.\n\nMade for marketing and creator teams that already work with Linkster.\n\nYou need a Linkster account with AI connections switched on for your company; your Linkster contact can enable them. The first time, sign in to Linkster and choose whether the plugin may only read or also make changes. It only sees your own company's data, and each request uses Linkster credits from your company's account.",
+        "developerName": "Linkster GmbH",
+        "category": "influencer marketing",
+        "capabilities": [
+          "Answer questions about campaigns, cooperations and their performance",
+          "Look up creators in your CRM with their social profiles and contacts",
+          "Report clicks, transactions, revenue and ROAS from Linkster tracking",
+          "Update cooperations, influencer notes and contacts after confirmation"
+        ],
+        "websiteURL": "https://linkster.co",
+        "supportURL": "https://app.linkster.co/",
+        "privacyPolicyURL": "https://www.linkster.co/privacy-policy/",
+        "termsOfServiceURL": "https://serv.linkster.co/terms/ai-connections?locale=en",
+        "defaultPrompt": [
+          "Which of my campaigns are active, and how did they perform over the last 30 days?",
+          "List the cooperations in my summer campaign that have no published content yet.",
+          "Show my top 10 influencers by revenue this year."
+        ],
+        "brandColor": "#19B576",
+        "brandColorDark": "#21D98E",
+        "logo": "./assets/icon.png",
+        "composerIcon": "./assets/icon.png"
+      },
+      "publication": {
+        "release_notes": "First release: connect your Linkster account and work with campaigns, creators, cooperations, tracking and performance."
+      }
+    }
+  }
+}
